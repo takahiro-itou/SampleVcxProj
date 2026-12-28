@@ -43,6 +43,14 @@
 
   <PropertyGroup Label="UserMacros" />
 
+  <!--  全構成共通のコンパイル設定  -->
+  <ItemDefinitionGroup>
+    <ClCompile>
+    </ClCompile>
+    <Link>
+    </Link>
+  </ItemDefinitionGroup>
+
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
